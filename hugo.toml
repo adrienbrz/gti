@@ -6,7 +6,7 @@ enableRobotsTXT = true
 
 [params]
   description = "Conteúdos sobre negócios, tecnologia, trabalho e educação."
-  author = "Redação Meu Blog"
+  author = "Redação GTIWEB"
   defaultImage = "/images/hero.jpg"
   # Configure quando tiver um endereço oficial:
   contactEmail = ""
