@@ -1,12 +1,3 @@
----
-title: "Sobre o GTI Web"
-date: 2026-12-10
-draft: false
-showDate: false
-showReadingTime: false
-showShareButtons: false
-showAuthor: false
----
 # Sobre o GTI Web
 
 ## Informação, conhecimento e oportunidades para transformar ideias em resultados.
