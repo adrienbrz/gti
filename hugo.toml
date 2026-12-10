@@ -1,12 +1,12 @@
 # IMPORTANTE: substitua o domínio abaixo pelo endereço real antes de publicar.
-baseURL = "https://seudominio.com/"
+baseURL = "https://gtiweb.com.br/"
 languageCode = "pt-br"
-title = "Meu Blog"
+title = "GTI Web"
 enableRobotsTXT = true
 
 [params]
   description = "Conteúdos sobre negócios, tecnologia, trabalho e educação."
-  author = "Redação GTIWEB"
+  author = "Redação GTI Web"
   defaultImage = "/images/hero.jpg"
   # Configure quando tiver um endereço oficial:
   contactEmail = ""
