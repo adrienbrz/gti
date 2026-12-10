@@ -1,17 +1,61 @@
----
-title: "Sobre"
-description: "Conheça a proposta editorial do Meu Blog."
----
+# Sobre o GTI Web
 
-O **Meu Blog** é um espaço dedicado à publicação de ideias, conhecimentos e perspectivas sobre quatro áreas: negócios, tecnologia, trabalho e educação.
+## Informação, conhecimento e oportunidades para transformar ideias em resultados.
 
-Nosso objetivo é apresentar conteúdos claros e úteis para quem deseja aprender, acompanhar mudanças e refletir sobre temas que fazem parte da vida profissional e da sociedade.
+O **GTI Web** é um portal de conteúdo dedicado à publicação de informações, orientações e conteúdos educativos sobre negócios, tecnologia, trabalho e educação.
 
-## Nossos temas
+Nosso objetivo é compartilhar conhecimento de forma clara, acessível e relevante, ajudando leitores a encontrar informações úteis para o dia a dia, o desenvolvimento profissional e a tomada de decisões.
 
-- **Negócios:** empreendedorismo, gestão, mercado e inovação.
-- **Tecnologia:** ferramentas, tendências e transformação digital.
-- **Trabalho:** carreira, produtividade e desenvolvimento profissional.
-- **Educação:** aprendizagem, ensino e formação contínua.
+## O que você encontra no GTI Web?
 
-Os conteúdos são publicados pela Redação Meu Blog e devem ser revisados e atualizados periodicamente.
+Nosso conteúdo está organizado em quatro áreas principais:
+
+### Negócios
+
+Informações sobre empreendedorismo, gestão, pequenos negócios, oportunidades de mercado e estratégias para quem deseja iniciar ou desenvolver uma atividade empresarial.
+
+### Tecnologia
+
+Artigos sobre ferramentas digitais, inovação, inteligência artificial, internet, aplicativos e recursos tecnológicos que facilitam a vida e o trabalho.
+
+### Trabalho
+
+Conteúdos sobre carreira, mercado de trabalho, profissões, currículos, desenvolvimento profissional e oportunidades de crescimento.
+
+### Educação
+
+Informações sobre aprendizagem, cursos, qualificação, formação profissional e desenvolvimento de conhecimentos e habilidades.
+
+## Nosso compromisso editorial
+
+Acreditamos que a informação de qualidade deve ser apresentada de maneira clara, organizada e compreensível.
+
+Por isso, buscamos desenvolver conteúdos que priorizem:
+
+- Clareza e facilidade de compreensão.
+- Relevância para os interesses dos leitores.
+- Organização e qualidade editorial.
+- Informações úteis e aplicáveis.
+- Atualização e revisão dos conteúdos sempre que necessário.
+
+Nosso compromisso é oferecer uma experiência de leitura informativa, transparente e acessível.
+
+## Nossa identidade
+
+O GTI Web é desenvolvido sob uma identidade editorial única. A produção e publicação dos conteúdos são atribuídas aos nossos colaboradores.
+
+Essa contribuição permite manter uma linha editorial consistente e uma comunicação unificada com os leitores.
+
+## Nosso propósito
+
+Queremos ser um espaço de consulta e aprendizado para pessoas interessadas em empreender, acompanhar as transformações tecnológicas, desenvolver suas carreiras e ampliar seus conhecimentos.
+
+O GTI Web acredita que o acesso à informação pode abrir caminhos, estimular ideias e criar novas oportunidades.
+
+**GTI Web —Gestão, Tecnologia e Informação. **
+
+## Entre em contato
+
+Sua opinião, sugestão ou dúvida é importante para nós.
+
+Para entrar em contato, acesse nossa página **Contato** e utilize os canais oficiais de comunicação do GTI Web.
