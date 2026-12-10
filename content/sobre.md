@@ -1,3 +1,12 @@
+---
+title: "Sobre o GTI Web"
+date: 2026-12-10
+draft: false
+showDate: false
+showReadingTime: false
+showShareButtons: false
+showAuthor: false
+---
 # Sobre o GTI Web
 
 ## Informação, conhecimento e oportunidades para transformar ideias em resultados.
@@ -51,8 +60,6 @@ Essa contribuição permite manter uma linha editorial consistente e uma comunic
 Queremos ser um espaço de consulta e aprendizado para pessoas interessadas em empreender, acompanhar as transformações tecnológicas, desenvolver suas carreiras e ampliar seus conhecimentos.
 
 O GTI Web acredita que o acesso à informação pode abrir caminhos, estimular ideias e criar novas oportunidades.
-
-**GTI Web —Gestão, Tecnologia e Informação. **
 
 ## Entre em contato
 
