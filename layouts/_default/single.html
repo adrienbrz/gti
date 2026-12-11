@@ -53,7 +53,7 @@
 
   <div class="article-body">{{ .Content }}</div>
 
-  {{ if ne .File.BaseFileName "sobre" }}
+ {{ if not $isInstitutionalPage }}
   <aside class="author-box">
     <div class="author-avatar" aria-hidden="true">{{ substr (site.Params.author | default "M") 0 1 | upper }}</div>
     <div>
