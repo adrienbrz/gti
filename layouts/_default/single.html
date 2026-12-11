@@ -27,7 +27,7 @@
   <p class="article-subtitle">{{ . }}</p>
 {{ end }}
 
-{{ if ne .File.BaseFileName "sobre" }}
+{{ if not $isInstitutionalPage }}
   <div class="article-meta">
     <span class="article-author">Por {{ .Params.author | default site.Params.author }}</span>
     <span class="meta-separator" aria-hidden="true">·</span>
