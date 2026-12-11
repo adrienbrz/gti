@@ -1,5 +1,6 @@
 {{ define "main" }}
 {{ $sections := slice "negocios" "tecnologia" "trabalho" "educacao" }}
+{{ $isInstitutionalPage := or (eq .File.BaseFileName "sobre") (eq .File.BaseFileName "contato") }}
 {{ $cover := .Params.image | default site.Params.defaultImage }}
 <article class="article-container">
   <nav class="breadcrumb" aria-label="Navegação estrutural">
