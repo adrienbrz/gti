@@ -19,7 +19,7 @@
     {{ end }}
     <h1>{{ .Title }}</h1>
     
-{{ if ne .File.BaseFileName "sobre" }}
+{{ if not $isInstitutionalPage }}
   {{ partial "share.html" . }}
 {{ end }}
 
