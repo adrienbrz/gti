@@ -52,6 +52,7 @@
 
   <div class="article-body">{{ .Content }}</div>
 
+  {{ if ne .File.BaseFileName "sobre" }}
   <aside class="author-box">
     <div class="author-avatar" aria-hidden="true">{{ substr (site.Params.author | default "M") 0 1 | upper }}</div>
     <div>
@@ -60,6 +61,7 @@
       <p>Conteúdo preparado para compartilhar conhecimento, ideias e perspectivas práticas.</p>
     </div>
   </aside>
+{{ end }}
 
   {{ if in $sections .Section }}
     {{ $related := where (where site.RegularPages "Section" .Section) "Permalink" "ne" .Permalink }}
