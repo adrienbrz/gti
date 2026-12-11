@@ -17,19 +17,31 @@
       <a class="article-category article-category-header" href="{{ .CurrentSection.RelPermalink }}">{{ .CurrentSection.Title }}</a>
     {{ end }}
     <h1>{{ .Title }}</h1>
-    {{ partial "share.html" . }}
-    {{ with .Description }}<p class="article-subtitle">{{ . }}</p>{{ end }}
-    <div class="article-meta">
-      <span class="article-author">Por {{ .Params.author | default site.Params.author }}</span>
-      <span class="meta-separator" aria-hidden="true">·</span>
-      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
-      <span class="meta-separator" aria-hidden="true">·</span>
-      <span>{{ .ReadingTime }} min de leitura</span>
-      {{ with .Lastmod }}{{ if ne (.Format "2006-01-02") ($.Date.Format "2006-01-02") }}
+    
+{{ if ne .File.BaseFileName "sobre" }}
+  {{ partial "share.html" . }}
+{{ end }}
+
+{{ with .Description }}
+  <p class="article-subtitle">{{ . }}</p>
+{{ end }}
+
+{{ if ne .File.BaseFileName "sobre" }}
+  <div class="article-meta">
+    <span class="article-author">Por {{ .Params.author | default site.Params.author }}</span>
+    <span class="meta-separator" aria-hidden="true">·</span>
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
+    <span class="meta-separator" aria-hidden="true">·</span>
+    <span>{{ .ReadingTime }} min de leitura</span>
+    {{ with .Lastmod }}
+      {{ if ne (.Format "2006-01-02") ($.Date.Format "2006-01-02") }}
         <span class="meta-separator" aria-hidden="true">·</span>
         <span>Atualizado em {{ . | time.Format ":date_long" }}</span>
-      {{ end }}{{ end }}
-    </div>
+      {{ end }}
+    {{ end }}
+  </div>
+{{ end }}
+
   </header>
 
   {{ with $cover }}
