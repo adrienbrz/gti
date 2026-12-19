@@ -7,9 +7,6 @@ description: "Concurso Receita Federal 2027 tem edital publicado com 146 vagas p
 categories: ["Trabalho"]
 image: "/images/edital-concurso-receita-federal-2027.webp"
 ---
-
-# Concurso Receita Federal 2027: Edital Publicado com 146 Vagas
-
 O **concurso da Receita Federal 2027 está com edital publicado!** São 146 vagas para a Carreira Tributária e Aduaneira, sendo 30 oportunidades para Auditor-Fiscal e 116 para Analista-Tributário.
 
 As inscrições poderão ser realizadas entre **21 de dezembro de 2026 e 4 de fevereiro de 2027**. Já as provas objetiva e discursiva estão previstas para o dia **21 de março de 2027**.
