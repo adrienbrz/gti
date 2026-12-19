@@ -5,7 +5,7 @@ date: 2026-12-18
 draft: false
 description: "Concurso Receita Federal 2027 tem edital publicado com 146 vagas para Auditor-Fiscal e Analista-Tributário. Confira inscrições, datas das provas, etapas da seleção e acesso ao edital."
 categories: ["Trabalho"]
-image: "/images/concurso-receita-federal-2027.webp"
+image: "/images/edital-concurso-receita-federal-2027"
 ---
 
 # Concurso Receita Federal 2027: Edital Publicado com 146 Vagas
