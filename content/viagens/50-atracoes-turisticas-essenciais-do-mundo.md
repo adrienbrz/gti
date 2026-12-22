@@ -4,7 +4,17 @@ date: 2026-12-22
 draft: false
 description: "Um atlas de 50 atrações turísticas essenciais, reunindo patrimônios históricos, culturais, religiosos, arquitetônicos e algumas das maiores maravilhas naturais do planeta."
 categories: ["Viagens"]
+image: "/images/atracoes-turisticas-do-mundo.webp"
 ---
+---
+title: "8 dicas de trabalho em casa para aumentar sua produtividade"
+date: 2026-11-17
+draft: false
+description: "Descubra 8 dicas práticas para trabalhar em casa, organizar sua rotina, administrar melhor o tempo e aumentar sua produtividade."
+categories: ["Trabalho"]
+image: "/images/dicas-de-trabalho-em-casa.webp"
+---
+
 Existem lugares que vão muito além de uma viagem de férias. São destinos que ajudam a compreender a história da humanidade, revelam a grandiosidade das civilizações, apresentam algumas das mais extraordinárias manifestações artísticas e arquitetônicas já construídas e permitem contemplar paisagens naturais que parecem pertencer a outro planeta.
 
 Da Grande Muralha da China às ruínas de Machu Picchu, das cidades sagradas do Oriente Médio às florestas da Amazônia, dos templos de Angkor às grandes cataratas do planeta, alguns lugares possuem uma importância tão excepcional que deveriam fazer parte dos sonhos de viagem de qualquer pessoa.
@@ -119,7 +129,7 @@ _Fotografia: Kai Pilger. Fonte: [Wikimedia Commons](https://commons.wikimedia.or
 
 ![Machu Picchu entre as montanhas dos Andes](https://commons.wikimedia.org/wiki/Special:FilePath/Machupicchu_%281%29.jpg?width=1200)
 
-_Fotografia: Gatodemichi. Fonte: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Machupicchu_(1).jpg). Licença: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)._
+_Fotografia: Gatodemichi. Fonte: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Machupicchu_%281%29.jpg). Licença: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)._
 
 - **Nome oficial:** Santuário Histórico de Machu Picchu — Historic Sanctuary of Machu Picchu.
 - **Localização:** Região de Cusco, Andes peruanos, Peru.
@@ -297,9 +307,6 @@ _Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de
 
 ### 15. Chichén Itzá
 
-![Pirâmide de El Castillo em Chichén Itzá, México](https://commons.wikimedia.org/wiki/Special:FilePath/Chichen%20Itza%20El%20Castillo.jpg?width=1200)
-
-_Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chichen%20Itza%20El%20Castillo.jpg)._
 
 - **Nome oficial:** Cidade Pré-Hispânica de Chichén Itzá — Pre-Hispanic City of Chichen-Itza.
 - **Localização:** Península de Yucatán, México.
@@ -333,9 +340,6 @@ _Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de
 
 ### 17. Borobudur
 
-![Templo budista de Borobudur, na ilha de Java](https://commons.wikimedia.org/wiki/Special:FilePath/Borobudur%20temple%20Indonesia.jpg?width=1200)
-
-_Imagem: CEphoto, Uwe Aranas; CC BY-SA 3.0. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Borobudur%20temple%20Indonesia.jpg)._
 
 - **Nome oficial:** Templo de Borobudur — Borobudur Temple Compounds.
 - **Localização:** Java Central, Indonésia.
@@ -351,9 +355,6 @@ _Imagem: CEphoto, Uwe Aranas; CC BY-SA 3.0. Fonte e detalhes de licença: [Wikim
 
 ### 18. Veneza
 
-![Grande Canal de Veneza visto da região da Ponte de Rialto](https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20the%20Grand%20Canal%20from%20Rialto%20to%20Ca%20Foscari.jpg?width=1200)
-
-_Imagem: Didier Descouens; CC BY-SA 4.0. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:View%20of%20the%20Grand%20Canal%20from%20Rialto%20to%20Ca%20Foscari.jpg)._
 
 - **Nome oficial:** Veneza e sua Lagoa — Venice and its Lagoon.
 - **Localização:** Região do Vêneto, Itália.
@@ -369,9 +370,6 @@ _Imagem: Didier Descouens; CC BY-SA 4.0. Fonte e detalhes de licença: [Wikimedi
 
 ### 19. Persepolis
 
-![Ruínas monumentais de Persépolis, no Irã](https://commons.wikimedia.org/wiki/Special:FilePath/Persepolis%20Iran%20Gate%20of%20All%20Nations.jpg?width=1200)
-
-_Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Persepolis%20Iran%20Gate%20of%20All%20Nations.jpg)._
 
 - **Nome oficial:** Persépolis — Persepolis.
 - **Localização:** Província de Fars, próximo a Shiraz, Irã.
@@ -405,9 +403,6 @@ _Imagem: Fulvio Spada; CC BY-SA 2.0. Fonte e detalhes de licença: [Wikimedia Co
 
 ### 21. Museu do Louvre
 
-![Museu do Louvre e sua pirâmide de vidro, em Paris](https://commons.wikimedia.org/wiki/Special:FilePath/Louvre%20Museum%20Paris.jpg?width=1200)
-
-_Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Louvre%20Museum%20Paris.jpg)._
 
 - **Nome oficial:** Museu do Louvre — Musée du Louvre.
 - **Localização:** Paris, França.
@@ -423,9 +418,6 @@ _Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de
 
 ### 22. Florença
 
-![Catedral de Santa Maria del Fiore e cúpula de Brunelleschi, em Florença](https://commons.wikimedia.org/wiki/Special:FilePath/Florence%20Cathedral%20from%20Michelangelo%20hill.jpg?width=1200)
-
-_Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Florence%20Cathedral%20from%20Michelangelo%20hill.jpg)._
 
 - **Nome oficial:** Centro Histórico de Florença — Historic Centre of Florence.
 - **Localização:** Toscana, Itália.
@@ -441,9 +433,6 @@ _Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de
 
 ### 23. Mont-Saint-Michel
 
-![Abadia e vila do Mont-Saint-Michel cercadas pela maré](https://commons.wikimedia.org/wiki/Special:FilePath/Mont%20Saint%20Michel%202012.jpg?width=1200)
-
-_Imagem: Giladtop; CC BY-SA 4.0. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mont%20Saint%20Michel%202012.jpg)._
 
 - **Nome oficial:** Monte Saint-Michel e sua Baía — Mont-Saint-Michel and its Bay.
 - **Localização:** Normandia, França.
@@ -495,9 +484,6 @@ _Imagem: James Martins; CC BY 3.0. Fonte e detalhes de licença: [Wikimedia Comm
 
 ### 26. Cataratas do Iguaçu
 
-![Vista panorâmica das Cataratas do Iguaçu](https://commons.wikimedia.org/wiki/Special:FilePath/Cataratas%20Iguazu%20vista%20general.jpg?width=1200)
-
-_Imagem: DINOCBA; CC BY 3.0. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cataratas%20Iguazu%20vista%20general.jpg)._
 
 - **Nome oficial:** Parque Nacional do Iguaçu e Parque Nacional Iguazú.
 - **Localização:** Fronteira entre Paraná, Brasil, e província de Misiones, Argentina.
@@ -513,9 +499,6 @@ _Imagem: DINOCBA; CC BY 3.0. Fonte e detalhes de licença: [Wikimedia Commons](h
 
 ### 27. Ilhas Galápagos
 
-![Paisagem vulcânica e costeira das Ilhas Galápagos](https://commons.wikimedia.org/wiki/Special:FilePath/Galapagos%20Islands.jpg?width=1200)
-
-_Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Galapagos%20Islands.jpg)._
 
 - **Nome oficial:** Arquipélago de Galápagos — Galápagos Islands.
 - **Localização:** Oceano Pacífico, Equador.
@@ -531,9 +514,6 @@ _Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de
 
 ### 28. Parque Nacional do Serengeti
 
-![Planícies e vida selvagem do Parque Nacional do Serengeti](https://commons.wikimedia.org/wiki/Special:FilePath/Serengeti%20National%20Park%20Tanzania.jpg?width=1200)
-
-_Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Serengeti%20National%20Park%20Tanzania.jpg)._
 
 - **Nome oficial:** Parque Nacional do Serengeti — Serengeti National Park.
 - **Localização:** Norte da Tanzânia, África Oriental.
@@ -549,9 +529,6 @@ _Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de
 
 ### 29. Cataratas Vitória
 
-![Vista das Cataratas Vitória e do desfiladeiro do Zambeze](https://commons.wikimedia.org/wiki/Special:FilePath/Victoria%20Falls%20from%20the%20air.jpg?width=1200)
-
-_Imagem: Jean-Marie Hullot; CC BY 3.0. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Victoria%20Falls%20from%20the%20air.jpg)._
 
 - **Nome oficial:** Mosi-oa-Tunya / Cataratas Vitória — Victoria Falls.
 - **Localização:** Fronteira entre Zâmbia e Zimbábue, no Rio Zambeze.
@@ -567,9 +544,6 @@ _Imagem: Jean-Marie Hullot; CC BY 3.0. Fonte e detalhes de licença: [Wikimedia 
 
 ### 30. Parque Nacional de Yellowstone
 
-![Piscina termal Grand Prismatic Spring, em Yellowstone](https://commons.wikimedia.org/wiki/Special:FilePath/Grand%20Prismatic%20Spring%20Yellowstone.jpg?width=1200)
-
-_Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grand%20Prismatic%20Spring%20Yellowstone.jpg)._
 
 - **Nome oficial:** Yellowstone National Park.
 - **Localização:** Principalmente Wyoming, com áreas em Montana e Idaho, Estados Unidos.
@@ -621,9 +595,6 @@ _Imagem: Winky; CC BY 2.0. Fonte e detalhes de licença: [Wikimedia Commons](htt
 
 ### 33. Uluru-Kata Tjuta
 
-![Formação rochosa de Uluru no território australiano](https://commons.wikimedia.org/wiki/Special:FilePath/Uluru%20aerial%20view.jpg?width=1200)
-
-_Imagem: Dietmar Rabich; CC BY-SA 4.0. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Uluru%20aerial%20view.jpg)._
 
 - **Nome oficial:** Parque Nacional Uluru-Kata Tjuta.
 - **Localização:** Território do Norte, Austrália.
@@ -693,9 +664,6 @@ _Imagem: Taewangkorea; CC BY-SA 4.0. Fonte e detalhes de licença: [Wikimedia Co
 
 ### 37. Delta do Okavango
 
-![Canais e ilhas verdes do Delta do Okavango](https://commons.wikimedia.org/wiki/Special:FilePath/Okavango%20Delta%20aerial%20view.jpg?width=1200)
-
-_Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Okavango%20Delta%20aerial%20view.jpg)._
 
 - **Nome oficial:** Delta do Okavango — Okavango Delta.
 - **Localização:** Norte de Botsuana, África Austral.
@@ -729,9 +697,6 @@ _Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de
 
 ### 39. Parque Nacional de Komodo
 
-![Ilhas e águas do Parque Nacional de Komodo](https://commons.wikimedia.org/wiki/Special:FilePath/Komodo%20Island%20Indonesia.jpg?width=1200)
-
-_Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Komodo%20Island%20Indonesia.jpg)._
 
 - **Nome oficial:** Parque Nacional de Komodo — Komodo National Park.
 - **Localização:** Ilhas de Komodo, Rinca, Padar e áreas marítimas adjacentes, Indonésia.
@@ -747,9 +712,6 @@ _Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de
 
 ### 40. Deserto da Namíbia e Sossusvlei
 
-![Dunas avermelhadas de Sossusvlei, no deserto da Namíbia](https://commons.wikimedia.org/wiki/Special:FilePath/Sossusvlei%20Dunes%20Namibia.jpg?width=1200)
-
-_Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sossusvlei%20Dunes%20Namibia.jpg)._
 
 - **Nome oficial:** Parque Namib-Naukluft e região de Sossusvlei.
 - **Localização:** Deserto da Namíbia, região de Hardap, Namíbia.
@@ -783,9 +745,6 @@ _Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de
 
 ### 42. Islândia: Paisagens Vulcânicas e Geotermais
 
-![Erupção de água quente do gêiser Strokkur, na Islândia](https://commons.wikimedia.org/wiki/Special:FilePath/Strokkur%20Geysir%20Iceland.jpg?width=1200)
-
-_Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Strokkur%20Geysir%20Iceland.jpg)._
 
 - **Nome oficial:** Região natural da Islândia, incluindo o Círculo Dourado e áreas vulcânicas e glaciais.
 - **Localização:** Islândia, Atlântico Norte.
@@ -819,9 +778,6 @@ _Imagem: Linda M Caldwell; CC BY-SA 4.0. Fonte e detalhes de licença: [Wikimedi
 
 ### 44. Varanasi e o Rio Ganges
 
-![Ghats e embarcações às margens do rio Ganges, em Varanasi](https://commons.wikimedia.org/wiki/Special:FilePath/Varanasi%20ghats%20at%20sunrise.jpg?width=1200)
-
-_Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Varanasi%20ghats%20at%20sunrise.jpg)._
 
 - **Nome oficial:** Varanasi — Cidade Sagrada do Ganges.
 - **Localização:** Estado de Uttar Pradesh, Índia.
@@ -837,9 +793,6 @@ _Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de
 
 ### 45. Medina de Marrakech
 
-![Praça Jemaa el-Fnaa e a medina de Marrakech](https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech%20Jemaa%20el-Fnaa.jpg?width=1200)
-
-_Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marrakech%20Jemaa%20el-Fnaa.jpg)._
 
 - **Nome oficial:** Medina de Marrakech — Medina of Marrakesh.
 - **Localização:** Marrakech, Marrocos.
@@ -855,9 +808,6 @@ _Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de
 
 ### 46. Rapa Nui — Ilha de Páscoa
 
-![Estátuas moai de Rapa Nui, na Ilha de Páscoa](https://commons.wikimedia.org/wiki/Special:FilePath/Easter%20Island%20moai%20Rano%20Raraku.jpg?width=1200)
-
-_Imagem: Camill1336; CC BY-SA 4.0. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Easter%20Island%20moai%20Rano%20Raraku.jpg)._
 
 - **Nome oficial:** Parque Nacional Rapa Nui.
 - **Localização:** Ilha de Páscoa, território chileno no Pacífico Sul.
@@ -873,9 +823,6 @@ _Imagem: Camill1336; CC BY-SA 4.0. Fonte e detalhes de licença: [Wikimedia Comm
 
 ### 47. Stonehenge
 
-![Círculo de pedras pré-histórico de Stonehenge, na Inglaterra](https://commons.wikimedia.org/wiki/Special:FilePath/Stonehenge%202007%2008.jpg?width=1200)
-
-_Imagem: garethwiscombe; CC BY 2.0. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stonehenge%202007%2008.jpg)._
 
 - **Nome oficial:** Stonehenge, Avebury e Sítios Associados.
 - **Localização:** Wiltshire, Inglaterra, Reino Unido.
@@ -909,9 +856,6 @@ _Imagem: autoria e licença indicadas na página do arquivo. Fonte e detalhes de
 
 ### 49. Parque Nacional de Fiordland e Milford Sound
 
-![Fiorde de Milford Sound no Parque Nacional de Fiordland](https://commons.wikimedia.org/wiki/Special:FilePath/Milford%20Sound%20New%20Zealand.jpg?width=1200)
-
-_Imagem: Bernard Spragg; domínio público. Fonte e detalhes de licença: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Milford%20Sound%20New%20Zealand.jpg)._
 
 - **Nome oficial:** Te Wahipounamu — Sudoeste da Nova Zelândia, incluindo Fiordland.
 - **Localização:** Ilha Sul, Nova Zelândia.
