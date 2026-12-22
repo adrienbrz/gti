@@ -5,9 +5,6 @@ draft: false
 description: "Um atlas de 50 atrações turísticas essenciais, reunindo patrimônios históricos, culturais, religiosos, arquitetônicos e algumas das maiores maravilhas naturais do planeta."
 categories: ["Viagens"]
 ---
-
-# 50 Atrações Turísticas Essenciais do Mundo
-
 Existem lugares que vão muito além de uma viagem de férias. São destinos que ajudam a compreender a história da humanidade, revelam a grandiosidade das civilizações, apresentam algumas das mais extraordinárias manifestações artísticas e arquitetônicas já construídas e permitem contemplar paisagens naturais que parecem pertencer a outro planeta.
 
 Da Grande Muralha da China às ruínas de Machu Picchu, das cidades sagradas do Oriente Médio às florestas da Amazônia, dos templos de Angkor às grandes cataratas do planeta, alguns lugares possuem uma importância tão excepcional que deveriam fazer parte dos sonhos de viagem de qualquer pessoa.
@@ -24,21 +21,21 @@ O objetivo não é estabelecer uma classificação definitiva, algo praticamente
 
 A seleção considera oito dimensões principais:
 
-### 1. Importância histórica: contribuição para a compreensão da história das civilizações e da humanidade.
+1. Importância histórica: contribuição para a compreensão da história das civilizações e da humanidade.
 
-### 2. Relevância cultural e simbólica: influência sobre religiões, sociedades, tradições e identidades culturais.
+2. Relevância cultural e simbólica: influência sobre religiões, sociedades, tradições e identidades culturais.
 
-### 3. Valor arquitetônico, artístico e arqueológico: excepcionalidade das construções, obras de arte e vestígios históricos.
+3. Valor arquitetônico, artístico e arqueológico: excepcionalidade das construções, obras de arte e vestígios históricos.
 
-### 4. Beleza natural: grandiosidade e excepcionalidade das paisagens.
+4. Beleza natural: grandiosidade e excepcionalidade das paisagens.
 
-### 5. Singularidade: características que tornam o lugar difícil ou impossível de substituir por outro destino.
+5. Singularidade: características que tornam o lugar difícil ou impossível de substituir por outro destino.
 
-### 6. Reconhecimento internacional: relevância patrimonial e reconhecimento por instituições culturais e científicas.
+6. Reconhecimento internacional: relevância patrimonial e reconhecimento por instituições culturais e científicas.
 
-### 7. Experiência presencial: qualidade, profundidade e impacto da visita.
+7. Experiência presencial: qualidade, profundidade e impacto da visita.
 
-### 8. Diversidade: representação de diferentes civilizações, ambientes naturais e tradições culturais.
+8. Diversidade: representação de diferentes civilizações, ambientes naturais e tradições culturais.
 
 O reconhecimento pela UNESCO é uma referência importante, mas não determina automaticamente a presença ou a posição de uma atração. O patrimônio mundial é uma ferramenta de reconhecimento e conservação, não um ranking turístico.
 
