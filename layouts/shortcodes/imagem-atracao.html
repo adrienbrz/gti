@@ -1,0 +1,37 @@
+
+{{- $src := .Get "src" -}}
+{{- $alt := .Get "alt" | default "Imagem da atração turística" -}}
+{{- $titulo := .Get "titulo" | default $alt -}}
+{{- $autor := .Get "autor" -}}
+{{- $licenca := .Get "licenca" -}}
+{{- $fonte := .Get "fonte" -}}
+
+<figure class="imagem-atracao">
+  <img
+    src="{{ $src }}"
+    alt="{{ $alt }}"
+    title="{{ $titulo }}"
+    loading="lazy"
+    decoding="async"
+  >
+
+  <figcaption>
+    <strong>{{ $titulo }}</strong>
+
+    {{ with $autor }}
+      — Fotografia: {{ . }}.
+    {{ end }}
+
+    {{ with $licenca }}
+      Licença: {{ . }}.
+    {{ end }}
+
+    {{ with $fonte }}
+      <a href="{{ . }}"
+         target="_blank"
+         rel="noopener noreferrer">
+        Fonte da imagem
+      </a>
+    {{ end }}
+  </figcaption>
+</figure>
