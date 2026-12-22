@@ -947,109 +947,109 @@ _Imagem: Ruud Zwart; CC BY-SA 3.0. Fonte e detalhes de licença: [Wikimedia Comm
 
 Esta seleção destaca os lugares que combinam excepcional relevância histórica ou natural com uma experiência presencial de grande impacto.
 
-### 1. Grande Muralha da China: uma das maiores realizações de engenharia e organização territorial da humanidade.
+1. Grande Muralha da China: uma das maiores realizações de engenharia e organização territorial da humanidade.
 
-### 2. Pirâmides de Gizé: testemunhos monumentais da civilização egípcia antiga.
+2. Pirâmides de Gizé: testemunhos monumentais da civilização egípcia antiga.
 
-### 3. Vaticano: concentração excepcional de patrimônio religioso, artístico e arquitetônico.
+3. Vaticano: concentração excepcional de patrimônio religioso, artístico e arquitetônico.
 
-### 4. Machu Picchu: uma das mais extraordinárias expressões da civilização inca.
+4. Machu Picchu: uma das mais extraordinárias expressões da civilização inca.
 
-### 5. Jerusalém: cidade de importância espiritual e histórica incomparável.
+5. Jerusalém: cidade de importância espiritual e histórica incomparável.
 
-### 6. Petra: uma cidade monumental esculpida na rocha e integrada ao ambiente desértico.
+6. Petra: uma cidade monumental esculpida na rocha e integrada ao ambiente desértico.
 
-### 7. Angkor: um dos maiores complexos arqueológicos e religiosos do mundo.
+7. Angkor: um dos maiores complexos arqueológicos e religiosos do mundo.
 
-### 8. Amazônia: uma das maiores e mais importantes regiões naturais do planeta.
+8. Amazônia: uma das maiores e mais importantes regiões naturais do planeta.
 
-### 9. Grande Barreira de Corais: um sistema marinho de importância ecológica e científica excepcional.
+9. Grande Barreira de Corais: um sistema marinho de importância ecológica e científica excepcional.
 
-### 10. Grand Canyon: uma das paisagens geológicas mais impressionantes da Terra.
+10. Grand Canyon: uma das paisagens geológicas mais impressionantes da Terra.
 
 
 ## As 10 atrações mais impressionantes historicamente
 
-### 1. Roma Antiga: referência fundamental para o direito, a arquitetura, a engenharia e a organização política.
+1. Roma Antiga: referência fundamental para o direito, a arquitetura, a engenharia e a organização política.
 
-### 2. Pirâmides de Gizé: expressão monumental da civilização egípcia.
+2. Pirâmides de Gizé: expressão monumental da civilização egípcia.
 
-### 3. Jerusalém: centro histórico e religioso de três grandes tradições monoteístas.
+3. Jerusalém: centro histórico e religioso de três grandes tradições monoteístas.
 
-### 4. Grande Muralha da China: testemunho da organização territorial e militar chinesa.
+4. Grande Muralha da China: testemunho da organização territorial e militar chinesa.
 
-### 5. Machu Picchu: expressão extraordinária da civilização inca.
+5. Machu Picchu: expressão extraordinária da civilização inca.
 
-### 6. Petra: testemunho da capacidade comercial, urbana e hidráulica dos nabateus.
+6. Petra: testemunho da capacidade comercial, urbana e hidráulica dos nabateus.
 
-### 7. Angkor: registro monumental da civilização Khmer.
+7. Angkor: registro monumental da civilização Khmer.
 
-### 8. Acrópole de Atenas: símbolo da cultura clássica grega.
+8. Acrópole de Atenas: símbolo da cultura clássica grega.
 
-### 9. Teotihuacán: uma das maiores cidades da Mesoamérica antiga.
+9. Teotihuacán: uma das maiores cidades da Mesoamérica antiga.
 
-### 10. Luxor e Vale dos Reis: conjunto essencial para compreender a religião e o poder no Egito faraônico.
+10. Luxor e Vale dos Reis: conjunto essencial para compreender a religião e o poder no Egito faraônico.
 
 
 ## As 10 maiores maravilhas naturais
 
-### 1. Amazônia: biodiversidade, rios e florestas de importância planetária.
+1. Amazônia: biodiversidade, rios e florestas de importância planetária.
 
-### 2. Grande Barreira de Corais: o maior sistema de recifes de coral do mundo.
+2. Grande Barreira de Corais: o maior sistema de recifes de coral do mundo.
 
-### 3. Grand Canyon: paisagem geológica de escala extraordinária.
+3. Grand Canyon: paisagem geológica de escala extraordinária.
 
-### 4. Cataratas do Iguaçu: uma das mais impressionantes concentrações de quedas d'água do planeta.
+4. Cataratas do Iguaçu: uma das mais impressionantes concentrações de quedas d'água do planeta.
 
-### 5. Galápagos: ecossistemas únicos e enorme relevância para a ciência da evolução.
+5. Galápagos: ecossistemas únicos e enorme relevância para a ciência da evolução.
 
-### 6. Serengeti: um dos maiores espetáculos de migração de animais terrestres.
+6. Serengeti: um dos maiores espetáculos de migração de animais terrestres.
 
-### 7. Cataratas Vitória: uma das mais impressionantes paisagens fluviais da África.
+7. Cataratas Vitória: uma das mais impressionantes paisagens fluviais da África.
 
-### 8. Yellowstone: fenômenos geotérmicos e ecossistemas naturais de grande importância.
+8. Yellowstone: fenômenos geotérmicos e ecossistemas naturais de grande importância.
 
-### 9. Delta do Okavango: sistema de áreas úmidas singular em ambiente semiárido.
+9. Delta do Okavango: sistema de áreas úmidas singular em ambiente semiárido.
 
-### 10. Patagônia, especialmente Torres del Paine: montanhas, glaciares e paisagens austrais de grande beleza.
+10. Patagônia, especialmente Torres del Paine: montanhas, glaciares e paisagens austrais de grande beleza.
 
 
 ## As 10 experiências culturais mais extraordinárias
 
-### 1. Jerusalém: contato com tradições fundamentais do judaísmo, cristianismo e islamismo.
+1. Jerusalém: contato com tradições fundamentais do judaísmo, cristianismo e islamismo.
 
-### 2. Vaticano: arte renascentista, arquitetura religiosa e história do cristianismo.
+2. Vaticano: arte renascentista, arquitetura religiosa e história do cristianismo.
 
-### 3. Kyoto: templos, jardins, cerimônias e tradições japonesas.
+3. Kyoto: templos, jardins, cerimônias e tradições japonesas.
 
-### 4. Varanasi: rituais e espiritualidade associados ao Rio Ganges.
+4. Varanasi: rituais e espiritualidade associados ao Rio Ganges.
 
-### 5. Marrakech: mercados, artesanato, gastronomia e vida urbana tradicional.
+5. Marrakech: mercados, artesanato, gastronomia e vida urbana tradicional.
 
-### 6. Angkor: arquitetura religiosa e história da civilização Khmer.
+6. Angkor: arquitetura religiosa e história da civilização Khmer.
 
-### 7. Samarcanda: herança cultural e arquitetônica da Rota da Seda.
+7. Samarcanda: herança cultural e arquitetônica da Rota da Seda.
 
-### 8. Florença: arte, arquitetura e história do Renascimento.
+8. Florença: arte, arquitetura e história do Renascimento.
 
-### 9. Samarcanda e cidades históricas da Ásia Central: intercâmbio de culturas, comércio e conhecimento.
+9. Samarcanda e cidades históricas da Ásia Central: intercâmbio de culturas, comércio e conhecimento.
 
-### 10. Rapa Nui: tradições polinésias, arqueologia monumental e identidade indígena.
+10. Rapa Nui: tradições polinésias, arqueologia monumental e identidade indígena.
 
 
 ## As 5 atrações que mais surpreendem os visitantes
 
 Esta é uma seleção subjetiva, baseada no contraste entre expectativa e experiência presencial.
 
-### 1. Petra: a chegada ao Tesouro pelo estreito desfiladeiro do Siq costuma ser uma experiência muito marcante.
+1. Petra: a chegada ao Tesouro pelo estreito desfiladeiro do Siq costuma ser uma experiência muito marcante.
 
-### 2. Angkor: a escala do conjunto arqueológico é muito maior do que a imagem isolada de Angkor Wat sugere.
+2. Angkor: a escala do conjunto arqueológico é muito maior do que a imagem isolada de Angkor Wat sugere.
 
-### 3. Amazônia: a dimensão da floresta e a experiência de navegar por seus rios podem transformar a percepção sobre a natureza.
+3. Amazônia: a dimensão da floresta e a experiência de navegar por seus rios podem transformar a percepção sobre a natureza.
 
-### 4. Cataratas do Iguaçu: a força da água, o som e a névoa são muito mais intensos presencialmente do que em fotografias.
+4. Cataratas do Iguaçu: a força da água, o som e a névoa são muito mais intensos presencialmente do que em fotografias.
 
-### 5. Uluru: a mudança de cores da formação rochosa ao longo do dia e seu significado cultural tornam a visita especialmente memorável.
+5. Uluru: a mudança de cores da formação rochosa ao longo do dia e seu significado cultural tornam a visita especialmente memorável.
 
 ## Atrações que merecem maior reconhecimento internacional
 
