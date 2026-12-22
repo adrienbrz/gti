@@ -4,7 +4,7 @@ date: 2026-12-22
 draft: false
 description: "Um atlas de 50 atrações turísticas essenciais, reunindo patrimônios históricos, culturais, religiosos, arquitetônicos e algumas das maiores maravilhas naturais do planeta."
 categories: ["Viagens"]
-image: "/images/atracoes-turisticas-do-mundo.webp"
+image: "/images/50-atracoes-turisticas-mundo.webp"
 ---
 Existem lugares que vão muito além de uma viagem de férias. São destinos que ajudam a compreender a história da humanidade, revelam a grandiosidade das civilizações, apresentam algumas das mais extraordinárias manifestações artísticas e arquitetônicas já construídas e permitem contemplar paisagens naturais que parecem pertencer a outro planeta.
 
