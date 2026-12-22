@@ -6,15 +6,6 @@ description: "Um atlas de 50 atrações turísticas essenciais, reunindo patrim�
 categories: ["Viagens"]
 image: "/images/atracoes-turisticas-do-mundo.webp"
 ---
----
-title: "8 dicas de trabalho em casa para aumentar sua produtividade"
-date: 2026-11-17
-draft: false
-description: "Descubra 8 dicas práticas para trabalhar em casa, organizar sua rotina, administrar melhor o tempo e aumentar sua produtividade."
-categories: ["Trabalho"]
-image: "/images/dicas-de-trabalho-em-casa.webp"
----
-
 Existem lugares que vão muito além de uma viagem de férias. São destinos que ajudam a compreender a história da humanidade, revelam a grandiosidade das civilizações, apresentam algumas das mais extraordinárias manifestações artísticas e arquitetônicas já construídas e permitem contemplar paisagens naturais que parecem pertencer a outro planeta.
 
 Da Grande Muralha da China às ruínas de Machu Picchu, das cidades sagradas do Oriente Médio às florestas da Amazônia, dos templos de Angkor às grandes cataratas do planeta, alguns lugares possuem uma importância tão excepcional que deveriam fazer parte dos sonhos de viagem de qualquer pessoa.
