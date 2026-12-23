@@ -1,8 +1,8 @@
 ---
-title: "Você sabe qual é a diferença entre um blog e um site?"
+title: "Blog ou Site: Qual a Diferença e Qual é Melhor para Você?"
 date: 2026-11-19
 draft: false
-description: "Entenda a diferença entre blog e site, conheça suas principais características e descubra como criar cada um deles."
+description: "Entenda o que é um blog, o que é um site e quais são as diferenças entre eles. Veja exemplos e descubra qual formato escolher para seu projeto."
 categories: ["Tecnologia"]
 image: "/images/diferenca-blog-site.webp"
 ---
@@ -122,6 +122,11 @@ Antigamente, era necessário conhecer linguagens de programação, como HTML, CS
 Atualmente, existem sistemas de gerenciamento de conteúdo, conhecidos como CMS, que facilitam a criação e a administração de sites.
 
 O WordPress é um exemplo bastante conhecido. Há também outras plataformas que permitem criar páginas sem precisar programar.
+
+Se você deseja criar uma presença profissional na internet,
+um site pode ser uma excelente opção. E não é necessário saber
+programar para começar: confira nosso guia sobre
+[como criar um site profissional sem saber programar](/tecnologia/como-criar-um-site-profissional-sem-saber-programar/).
 
 ### Passo 2: Escolha um domínio e uma hospedagem
 
