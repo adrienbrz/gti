@@ -14,7 +14,7 @@ Neste guia, você vai conhecer opções de ar-condicionado de diferentes categor
 
 > **Aviso:** este artigo contém links de afiliados. Podemos receber uma comissão por compras qualificadas, sem custo adicional para você.
 
-![Comparativo de ar-condicionado Split econômico, Inverter, de janela, portátil e premium](/images/melhores-ar-condicionados.webp)
+![Comparativo de ar-condicionado Split econômico, Inverter, de janela, portátil e premium](/images/comprar-ar-condicionado.webp)
 
 ## Qual é o melhor ar-condicionado?
 
