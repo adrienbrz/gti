@@ -26,3 +26,12 @@ enableRobotsTXT = true
 [markup.goldmark]
   [markup.goldmark.renderer]
     unsafe = false
+
+[outputFormats.news-sitemap]
+  mediaType = "application/xml"
+  baseName = "news_sitemap"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "news-sitemap"]
